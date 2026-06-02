@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>管理員後台 | 永續食光</title>
+    <link rel="stylesheet" href="style.css?v=20260602_6">
+</head>
+<body>
+    <!-- 動態背景 (Animated Blobs) -->
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">🍃 永續食光</a>
+            <ul id="nav-links">
+                <!-- Javascript dynamically fills this -->
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1 class="page-title">校園總覽數據看板</h1>
+        <p class="page-subtitle">逢甲大學永續食光計畫執行成效</p>
+
+        <section style="margin-bottom: 3rem;">
+            <div class="stats-container">
+                <div class="stat-box" style="background: rgba(236, 253, 245, 0.85); border: 1px solid #A7F3D0;">
+                    <h4 style="color: #047857; margin-bottom: 0.5rem; font-size: 1.1rem; font-weight: bold;">全校累積拯救食物</h4>
+                    <p style="font-size: 2.5rem; font-weight: bold; color: #065F46;"><span id="admin-total-food">0</span> <span style="font-size: 1.2rem;">份</span></p>
+                </div>
+                <div class="stat-box" style="background: rgba(239, 246, 255, 0.85); border: 1px solid #BFDBFE;">
+                    <h4 style="color: #1D4ED8; margin-bottom: 0.5rem; font-size: 1.1rem; font-weight: bold;">全校減少碳排量</h4>
+                    <p style="font-size: 2.5rem; font-weight: bold; color: #1E3A8A;"><span id="admin-total-carbon">0</span> <span style="font-size: 1.2rem;">kg</span></p>
+                </div>
+                <div class="stat-box" style="background: rgba(254, 242, 242, 0.85); border: 1px solid #FECACA;">
+                    <h4 style="color: #B91C1C; margin-bottom: 0.5rem; font-size: 1.1rem; font-weight: bold;">全校流通點數</h4>
+                    <p style="font-size: 2.5rem; font-weight: bold; color: #991B1B;"><span id="admin-total-points">0</span> <span style="font-size: 1.2rem;">點</span></p>
+                </div>
+            </div>
+        </section>
+
+        <h2 class="page-title" style="font-size: 2rem;">店家申請審核</h2>
+        <p class="page-subtitle">請審核新註冊的合作店家</p>
+
+        <div class="table-container">
+            <div style="overflow-x: auto;">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>店家名稱 / 帳號</th>
+                            <th>註冊時間</th>
+                            <th>申請狀態</th>
+                            <th>操作</th>
+                        </tr>
+                    </thead>
+                    <tbody id="admin-pending-tbody">
+                        <!-- JavaScript 動態產生 -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <h2 class="page-title" style="font-size: 2rem; margin-top: 3rem;">合作店家總覽</h2>
+        <p class="page-subtitle">檢視各商家的營運數據與減碳貢獻</p>
+
+        <div class="table-container" style="margin-bottom: 3rem;">
+            <div style="overflow-x: auto;">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>店家名稱 / 帳號</th>
+                            <th>目前上架餐盒數</th>
+                            <th>累積賣出數量</th>
+                            <th>累積減碳量 (kg)</th>
+                            <th>狀態</th>
+                        </tr>
+                    </thead>
+                    <tbody id="admin-merchants-tbody">
+                        <!-- JavaScript 動態產生 -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 永續食光 - 逢甲大學專屬場域</p>
+    </footer>
+
+    <script src="main.js?v=20260602_6"></script>
+</body>
+</html>

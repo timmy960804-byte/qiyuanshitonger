@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>個人中心 | 永續食光</title>
+    <link rel="stylesheet" href="style.css?v=20260602_6">
+</head>
+<body>
+    <!-- 動態背景 (Animated Blobs) -->
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">🍃 永續食光</a>
+            <ul id="nav-links">
+                <!-- Javascript dynamically fills this -->
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="profile-header">
+            <h1 id="user-name">載入中...</h1>
+            <p style="color: var(--text-muted);">感謝您為地球做出的貢獻！</p>
+        </div>
+
+        <div class="stats-container">
+            <div class="stat-box">
+                <div class="stat-label">累積永續點數</div>
+                <div class="stat-value" id="user-points">0</div>
+                <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.5rem;">可用於折抵餐盒消費 (1點=1元)</p>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">減少碳排量 (kg)</div>
+                <div class="stat-value" id="user-carbon">0</div>
+                <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.5rem;">您是地球的英雄！</p>
+            </div>
+        </div>
+
+        <h2 class="page-title" style="font-size: 2rem;">我的預約與兌換紀錄</h2>
+        <div class="table-container">
+            <div style="overflow-x: auto;">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>日期</th>
+                            <th>店家</th>
+                            <th>餐盒項目</th>
+                            <th>折抵點數</th>
+                            <th>獲得點數</th>
+                            <th>實付金額</th>
+                        </tr>
+                    </thead>
+                    <tbody id="history-tbody">
+                        <!-- JavaScript 動態產生 -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 永續食光 - 逢甲大學專屬場域</p>
+    </footer>
+
+    <script src="main.js?v=20260602_6"></script>
+</body>
+</html>
